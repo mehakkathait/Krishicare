@@ -55,7 +55,7 @@ formData.append("userId", user._id);
 
   return (
   <Layout>
-    <div className="max-w-3xl mx-auto">
+    <div className="max-w-3xl mx-auto px-4 sm:px-6">
 
       {/* HEADER */}
       <div className="mb-8">
@@ -68,7 +68,7 @@ formData.append("userId", user._id);
       </div>
 
       {/* UPLOAD CARD */}
-      <div className="bg-white/80 backdrop-blur-lg border border-green-100 rounded-3xl shadow-xl p-8">
+      <div className="bg-white/80 backdrop-blur-lg border border-green-100 rounded-3xl shadow-xl p-6 sm:p-8">
 
         {/* UPLOAD BOX */}
         <label className="flex flex-col items-center justify-center border-2 border-dashed border-green-300 rounded-2xl p-8 cursor-pointer hover:bg-green-50 transition overflow-hidden">

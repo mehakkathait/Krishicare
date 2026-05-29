@@ -318,7 +318,7 @@ const cleanText = (text) => {
 
             {/* MESSAGE BUBBLE */}
             <div
-  className={`max-w-[75%] px-5 py-3 rounded-3xl text-sm leading-relaxed shadow-lg backdrop-blur-md transition-all duration-300 ${
+  className={`max-w-[80%] sm:max-w-[65%] break-words px-5 py-3 rounded-3xl text-sm leading-relaxed shadow-lg backdrop-blur-md transition-all duration-300 ${
     msg.role === "assistant"
       ? "bg-white/80 border border-green-100 text-gray-700"
       : "bg-gradient-to-br from-green-500 to-emerald-600 text-white shadow-green-200"
@@ -345,7 +345,7 @@ const cleanText = (text) => {
           {msg.role === "assistant" &&
   language !== "English" &&
   i === messages.length - 1 && (
-    <div className="ml-10 max-w-[65%] bg-green-50 border rounded-xl px-4 py-3 text-sm shadow-sm">
+    <div className="ml-0 sm:ml-10 max-w-[80%] sm:max-w-[65%] bg-green-50 border rounded-xl px-4 py-3 text-sm shadow-sm">
 
       <p className="text-xs text-gray-500 mb-1">
         🌍 {language} Translation

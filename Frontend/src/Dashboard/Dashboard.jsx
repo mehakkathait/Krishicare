@@ -33,15 +33,16 @@ setHistory(res.data);
 
   return (
     <Layout>
-      {/* HEADER */}
-      <div className="mb-10">
-        <h1 className="text-3xl font-bold text-green-900">
-          🌿 Crop Dashboard
-        </h1>
-        <p className="text-gray-600 mt-2">
-          Monitor your crop health and AI scan insights
-        </p>
-      </div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        {/* HEADER */}
+        <div className="mb-10">
+          <h1 className="text-3xl font-bold text-green-900">
+            🌿 Crop Dashboard
+          </h1>
+          <p className="text-gray-600 mt-2">
+            Monitor your crop health and AI scan insights
+          </p>
+        </div>
 
       {/* STATS */}
       <div className="grid md:grid-cols-3 gap-6 mb-10">
@@ -73,7 +74,7 @@ setHistory(res.data);
       </div>
 
       {/* QUICK ACTION */}
-      <div className="bg-white rounded-2xl shadow p-6 mb-10 flex justify-between items-center">
+      <div className="bg-white rounded-2xl shadow p-6 mb-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h3 className="text-lg font-semibold text-green-800">
             New Scan
@@ -149,7 +150,7 @@ setHistory(res.data);
           </div>
         )}
       </div>
-
+    </div>
     </Layout>
   );
 };

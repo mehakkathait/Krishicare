@@ -2,17 +2,13 @@ import React, { useState, useEffect } from 'react'
 import { Menu, X, Sprout, ChevronDown } from 'lucide-react'
 import {Link} from 'react-router-dom'
 
-const navLinks = (
-
-  <>
-    <Link to="/">Home</Link>
-    <Link to="/library"> Pests & Diseases</Link>
-    <Link to="/about">About us</Link>
-     <Link to="/disease"> Disease Solution </Link>
-      <Link to="/guidance">Guidance</Link>
-     
-  </>
-)
+const navLinks = [
+  { to: '/', label: 'Home' },
+  { to: '/library', label: 'Pests & Diseases' },
+  { to: '/about', label: 'About us' },
+  { to: '/disease', label: 'Disease Solution' },
+  { to: '/guidance', label: 'Guidance' },
+]
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -42,12 +38,20 @@ export default function Navbar() {
         </a>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center  gap-8">
-          {navLinks}
+        <nav className="hidden md:flex items-center gap-6">
+          {navLinks.map((link) => (
+            <Link
+              key={link.to}
+              to={link.to}
+              className="text-sm text-green-900 hover:text-green-700 transition"
+            >
+              {link.label}
+            </Link>
+          ))}
         </nav>
 
       {/* CTA */}
-<div className="hidden md:flex items-center gap-15">
+<div className="hidden md:flex items-center gap-4">
   <Link
     to="/login"
     className="px-5 py-2.5 bg-green-600 hover:bg-green-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all duration-200 hover:-translate-y-0.5"
@@ -75,19 +79,32 @@ export default function Navbar() {
     
      {/* Mobile Menu */}
       {menuOpen && (
-        <div className="md:hidden bg-white border-t border-green-100 px-6 py-4 space-y-1 shadow-lg">
-          {navLinks}
-          <div className="pt-3">
+        <div className="md:hidden bg-white border-t border-green-100 px-6 py-4 space-y-3 shadow-lg">
+          {navLinks.map((link) => (
             <Link
-              to="/solution"
-              className="block text-center px-5 py-3 bg-green-600 text-white text-sm font-semibold rounded-xl"
+              key={link.to}
+              to={link.to}
+              className="block text-sm text-green-900 hover:text-green-700 transition"
             >
-              Get the Solution
+              {link.label}
+            </Link>
+          ))}
+
+          <div className="pt-3 border-t border-green-100 space-y-2">
+            <Link
+              to="/login"
+              className="block w-full text-center px-5 py-3 bg-green-600 text-white text-sm font-semibold rounded-xl"
+            >
+              Login
+            </Link>
+            <Link
+              to="/signup"
+              className="block w-full text-center px-5 py-3 bg-green-600 text-white text-sm font-semibold rounded-xl"
+            >
+              Signup
             </Link>
           </div>
         </div>
-
-
       )}
     </header>
   )

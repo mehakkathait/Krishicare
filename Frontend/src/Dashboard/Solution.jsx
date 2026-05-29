@@ -225,26 +225,26 @@ const Solution = () => {
 };
 
   return (
-  <div className="flex">
+    <div className="min-h-screen lg:flex">
 
-    {/* SIDEBAR */}
-    <Sidebar />
+      {/* SIDEBAR */}
+      <Sidebar />
 
-    {/* MAIN CONTENT */}
-    <div className="ml-64 w-full min-h-screen bg-gradient-to-br from-green-50 to-emerald-100 p-8">
+      {/* MAIN CONTENT */}
+      <div className="lg:ml-64 w-full min-h-screen bg-gradient-to-br from-green-50 to-emerald-100 p-6 sm:p-8">
+        <div className="max-w-7xl mx-auto">
+          {/* HEADER */}
+          <div className="mb-8">
+            <h1 className="text-3xl sm:text-4xl font-bold text-green-900">
+              Crop Dashboard
+            </h1>
+            <p className="text-gray-600 mt-2 max-w-2xl">
+              Monitor and manage your crop health
+            </p>
+          </div>
 
-      {/* HEADER */}
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold text-green-900">
-          Crop Dashboard
-        </h1>
-        <p className="text-gray-600">
-          Monitor and manage your crop health
-        </p>
-      </div>
-
-        {/* STATS */}
-        <div className="grid grid-cols-3 gap-6 mb-10">
+          {/* STATS */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6 mb-10">
 
   <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
     <p className="text-gray-500">Total Scans</p>
@@ -274,7 +274,7 @@ const Solution = () => {
 <div className="grid lg:grid-cols-3 gap-8">
 
   {/* LEFT: UPLOAD PANEL */}
-  <div className="bg-white rounded-3xl shadow-lg p-6 h-fit sticky top-24">
+  <div className="bg-white rounded-3xl shadow-lg p-6 h-fit">
 
     <h2 className="text-lg font-semibold text-green-800 mb-4">
       📤 New Scan

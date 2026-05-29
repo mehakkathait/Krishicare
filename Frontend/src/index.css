@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen overflow-x-hidden bg-white text-slate-900;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}

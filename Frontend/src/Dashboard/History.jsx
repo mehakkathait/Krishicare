@@ -25,9 +25,10 @@ const History = () => {
 
   return (
     <Layout>
-      <h1 className="text-2xl font-bold mb-6">Scan History</h1>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <h1 className="text-2xl font-bold mb-6">Scan History</h1>
 
-      <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-6">
         {history.map((item, i) => (
           <div
             key={i}
@@ -63,6 +64,7 @@ const History = () => {
             </div>
           </div>
         ))}
+        </div>
       </div>
     </Layout>
   );
